@@ -12,7 +12,8 @@ This repo is actively growing. No fluff, no filler — only content I've actuall
 |------|--------|--------|
 | CompTIA Security+ | CompTIA | ✅ Verified |
 | CompTIA PenTest+ | CompTIA | ✅ Verified |
-| eJPT | INE / eLearnSecurity | 🔄 In progress |
+| eJPT | INE / eLearnSecurity | ✅ Verified |
+| CRTP | Altered Security | 🔄 In progress |
 
 ---
 
@@ -21,6 +22,7 @@ This repo is actively growing. No fluff, no filler — only content I've actuall
 ```
 RedTeam-labs/
 ├── writeups/
+│   ├── GOAD-MINILAB/
 │   ├── tryhackme/
 │   └── hackthebox/
 ├── methodology/
@@ -32,19 +34,9 @@ RedTeam-labs/
 
 ## Writeups
 
-Machines documented with full methodology: recon → exploitation → post-exploitation → lessons learned.
+Machines documented with full methodology: recon → foothold → privilege escalation → lessons learned.
 
-### TryHackMe
-
-| Machine | OS | Difficulty | Writeup |
-|---------|----|------------|---------|
-| *(first writeup coming this week)* | — | — | — |
-
-### HackTheBox
-
-| Machine | OS | Difficulty | Writeup |
-|---------|----|------------|---------|
-| *(first writeup coming this week)* | — | — | — |
+- **[GOAD MINILAB — Self-Hosted AD Lab](writeups/GOAD-MINILAB/GOAD-MINILAB-writeup.md)** — full domain compromise starting from an anonymous RPC session, through lateral movement and in-memory credential harvesting, to Domain Admin on the DC.
 
 ---
 
@@ -52,22 +44,19 @@ Machines documented with full methodology: recon → exploitation → post-explo
 
 Notes on pentesting workflow built from practice, not theory.
 
-- **Recon:** nmap, gobuster, ffuf, whatweb
-- **Web attacks:** SQLi, file upload, path traversal, XSS — labs via PortSwigger
-- **Post-exploitation:** sudo misconfigs, SUID, cron jobs, writable paths
-- **References:** [HackTricks](https://book.hacktricks.xyz) · [GTFOBins](https://gtfobins.github.io) · [RevShells](https://www.revshells.com)
-
 ---
 
 ## Current Focus
 
-Working through the eJPT certification track using:
+Preparing for the **CRTP (Certified Red Team Professional)** certification, specializing in Active Directory / Red Team infrastructure attacks.
 
-- [TryHackMe](https://tryhackme.com/p/xXbanditXx) — free rooms: Nmap, Network Services, Metasploit, Vulnversity, Blue
-- [HackTheBox Starting Point](https://app.hackthebox.com/users/2476444) — Tier 0 → Tier 2
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — SQL injection, file upload, path traversal
+Practicing on a self-hosted **GOAD MINILAB** environment (VirtualBox, built and troubleshot from scratch — WSL, Hyper-V/VirtualBox conflicts, and all), attacking from a dedicated Kali VM. Weekly goal: one report-style writeup added to this repo.
 
-Timeline: eJPT exam target — end of July 2026.
+- Self-hosted lab: **GOAD MINILAB** (Orange Cyberdefense) — enumeration, credential harvesting, lateral movement, pass-the-hash
+- [TryHackMe](https://tryhackme.com/p/xXbanditXx) — free AD-focused rooms: Attacktive Directory, VulnNet: Roasted, AD Certificate Templates
+- Reference material: ired.team, hackndo
+
+Timeline: CRTP exam target — Q1 2027.
 
 ---
 
@@ -79,4 +68,5 @@ Timeline: eJPT exam target — end of July 2026.
 
 ---
 
-*Last updated: May 2026*
+*Last updated: December 2026*
+
