@@ -105,16 +105,12 @@ The disclosed credential was tested systematically against both hosts and multip
 
 <img width="935" height="71" alt="image" src="https://github.com/user-attachments/assets/51681c8c-eede-41ed-82ac-04efdcbb013e" />
 
-
 <img width="710" height="216" alt="image" src="https://github.com/user-attachments/assets/9b0bd3bb-ca9f-4de4-83cb-9a188d13c355" />
 
-
 <img width="377" height="133" alt="image" src="https://github.com/user-attachments/assets/d9ff3085-0bb2-4584-a53d-767960012821" />
-
-
+<br><br>
 <img width="604" height="171" alt="image" src="https://github.com/user-attachments/assets/84932ffe-9207-40a8-af3b-3f384982fadc" />
-
-
+<br><br>
 <img width="392" height="55" alt="image" src="https://github.com/user-attachments/assets/c8beddbb-9bce-4645-b8c1-925f344b4cee" />
 
 
@@ -191,7 +187,8 @@ Rather than executing anything on the target, LSASS memory was read remotely ove
 lsassy -d mini.lab -u bob -p 'superman' 192.168.56.31
 ```
 
-<img width="944" height="388" alt="image" src="https://github.com/user-attachments/assets/296278e2-0126-4f34-8f5f-2ef20974fbb9" />
+<img width="944" height="388" alt="image" src="https://github.com/user-attachments/assets/a37874fa-c03c-49b6-bff6-c5e5fc7794eb" />
+
 
 
 This revealed that `carol` had an **active, live session** on WS01 at the time of the attack — a credential that would never have appeared in a disk-based cached-credentials dump.
